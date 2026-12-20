@@ -1,0 +1,16 @@
+{
+  "name": "echofall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ECHOFALL: a 3D boss duel where the boss learns how you fight",
+  "scripts": {
+    "bundle": "esbuild src/game.js --bundle --minify --format=iife --loader:.glb=binary --outfile=bundle.js"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}

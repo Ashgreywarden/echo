@@ -1,0 +1,32 @@
+// CC0 models, embedded so the game also runs from a double-clicked file.
+// mannequin: Quaternius Universal Animation Library. d_* and h_*: KayKit packs by Kay Lousberg.
+import d_column from '../assets/d_column.glb';
+import d_pillar from '../assets/d_pillar.glb';
+import d_pillar_decorated from '../assets/d_pillar_decorated.glb';
+import d_rubble_half from '../assets/d_rubble_half.glb';
+import d_rubble_large from '../assets/d_rubble_large.glb';
+import d_sword_shield_broken from '../assets/d_sword_shield_broken.glb';
+import d_torch_mounted from '../assets/d_torch_mounted.glb';
+import d_wall from '../assets/d_wall.glb';
+import d_wall_arched from '../assets/d_wall_arched.glb';
+import d_wall_archedwindow_gated from '../assets/d_wall_archedwindow_gated.glb';
+import d_wall_broken from '../assets/d_wall_broken.glb';
+import d_wall_cracked from '../assets/d_wall_cracked.glb';
+import d_wall_half from '../assets/d_wall_half.glb';
+import d_wall_pillar from '../assets/d_wall_pillar.glb';
+import h_arch from '../assets/h_arch.glb';
+import h_bone_A from '../assets/h_bone_A.glb';
+import h_crypt from '../assets/h_crypt.glb';
+import h_fence_broken from '../assets/h_fence_broken.glb';
+import h_grave_A from '../assets/h_grave_A.glb';
+import h_gravemarker_A from '../assets/h_gravemarker_A.glb';
+import h_gravestone from '../assets/h_gravestone.glb';
+import h_lantern_standing from '../assets/h_lantern_standing.glb';
+import h_post_skull from '../assets/h_post_skull.glb';
+import h_ribcage from '../assets/h_ribcage.glb';
+import h_shrine_candles from '../assets/h_shrine_candles.glb';
+import h_skull from '../assets/h_skull.glb';
+import h_tree_dead_large from '../assets/h_tree_dead_large.glb';
+import h_tree_dead_medium from '../assets/h_tree_dead_medium.glb';
+import mannequin from '../assets/mannequin.glb';
+export const FILES = { d_column, d_pillar, d_pillar_decorated, d_rubble_half, d_rubble_large, d_sword_shield_broken, d_torch_mounted, d_wall, d_wall_arched, d_wall_archedwindow_gated, d_wall_broken, d_wall_cracked, d_wall_half, d_wall_pillar, h_arch, h_bone_A, h_crypt, h_fence_broken, h_grave_A, h_gravemarker_A, h_gravestone, h_lantern_standing, h_post_skull, h_ribcage, h_shrine_candles, h_skull, h_tree_dead_large, h_tree_dead_medium, mannequin };
